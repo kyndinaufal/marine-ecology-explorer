@@ -1,0 +1,9 @@
+﻿Simbol,Definisi,Nilai_empiris,Satuan,Status,Rentang_atau_perlakuan,Catatan
+r,Laju pertumbuhan intrinsik mangsa,,tahun-1,Belum tersedia langsung,Tidak diisi sebagai nilai empiris; gunakan skenario ilustratif 0.3–1.0,Tidak boleh disamakan dengan K von Bertalanffy.
+K,Daya dukung lingkungan mangsa pada skala indeks,,indeks relatif,Belum tersedia,Skenario ilustratif 1.05–1.50,Bukan K_VB; data produksi tidak mengukur carrying capacity.
+a,Koefisien serangan maksimum pada respons Holling II,,tahun-1,Belum tersedia,Skenario ilustratif 2.5–6.0,Tidak diestimasi dari data tangkapan; perlu diet/consumption data.
+h,Konstanta setengah kejenuhan,,indeks relatif,Belum tersedia,Skenario ilustratif 0.2–0.8,Skala konsisten dengan N yang dinormalisasi.
+e,Efisiensi konversi mangsa menjadi predator,,tak berdimensi,Belum tersedia untuk stok lokal,Skenario ilustratif 0.2–0.6,Bukan proporsi diet; perlu energy/production conversion evidence.
+m,Mortalitas alami predator,1.13,tahun-1,Literatur pembanding,Nilai acuan Chodrijah et al. (2013); uji sensitivitas 0.85–1.41,"Tongkol komo Laut Jawa; sampel 2012, bukan estimasi 2019–2025."
+qN*EN,Mortalitas penangkapan mangsa,,tahun-1,Tidak tersedia,Tidak dimasukkan pada model utama,Butuh data upaya tangkap/CPUE.
+qP*EP,Mortalitas penangkapan predator,,tahun-1,Tidak tersedia,Tidak dimasukkan pada model utama,Butuh data upaya tangkap/CPUE.

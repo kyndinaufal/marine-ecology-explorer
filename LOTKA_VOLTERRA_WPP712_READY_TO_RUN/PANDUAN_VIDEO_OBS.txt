@@ -1,0 +1,45 @@
+PANDUAN VIDEO PRESENTASI – PROYEK LOTKA–VOLTERRA WPPNRI 712
+Durasi yang disarankan: 5–7 menit
+
+A. SUSUNAN VIDEO
+1. Pembukaan dan judul (0:00–0:30)
+   Tampilkan judul penelitian dan identitas penyaji.
+   Narasi: “Penelitian ini membahas simulasi dinamika interaksi ikan teri sebagai mangsa dan tongkol komo sebagai predator di WPPNRI 712 menggunakan model Rosenzweig–MacArthur dengan respons fungsional Holling tipe II.”
+
+2. Latar belakang dan tujuan (0:30–1:15)
+   Jelaskan pentingnya ikan pelagis kecil dan predatornya, serta tujuan mengeksplorasi dinamika interaksi menggunakan model matematis.
+   Hindari menyatakan bahwa hubungan predasi lokal sudah terbukti secara langsung.
+
+3. Data dan sumber (1:15–2:00)
+   Tampilkan tabel/grafik produksi 2019–2025.
+   Narasi: “Data produksi diperoleh dari KKP/Satu Data KKP, Data Tabular Produksi Perikanan Tangkap Laut. Produksi merupakan hasil tangkapan, bukan pengukuran biomassa atau kelimpahan.”
+
+4. Metode dan persamaan (2:00–3:00)
+   Tampilkan dua persamaan model dan jelaskan N, P, r, K, a, h, e, dan m.
+   Jelaskan bahwa N dan P pada simulasi merupakan indeks relatif.
+   Jelaskan bahwa m=1,13 tahun⁻¹ merupakan nilai pembanding dari Chodrijah et al. (2013), sedangkan parameter lainnya pada skenario merupakan asumsi eksploratif.
+
+5. Demonstrasi notebook dan website (3:00–5:30)
+   Tampilkan notebook: audit data, grafik produksi, indeks relatif, simulasi skenario, sensitivitas.
+   Buka website dengan `streamlit run app.py`; gerakkan slider parameter dan tunjukkan perubahan grafik.
+   Sebutkan bahwa hasil adalah simulasi skenario, bukan kalibrasi stok.
+
+6. Kesimpulan dan keterbatasan (5:30–6:30)
+   Ringkas pola produksi yang terlihat dan perilaku simulasi.
+   Tekankan keterbatasan: tidak ada CPUE, upaya penangkapan, biomassa/kelimpahan, dan data konsumsi lokal yang memadai.
+   Rekomendasikan data tersebut untuk penelitian lanjutan.
+
+B. PENGATURAN OBS STUDIO
+1. Buka OBS Studio.
+2. Pada Sources, tekan + lalu pilih Display Capture atau Window Capture.
+3. Jika ingin narasi suara, pilih Audio Input Capture dan gunakan mikrofon.
+4. Pada Settings > Video, gunakan 1920×1080 (jika perangkat mendukung) dan 30 FPS.
+5. Pada Settings > Output > Recording, pilih format MKV agar rekaman lebih aman jika aplikasi berhenti mendadak.
+6. Setelah selesai, gunakan File > Remux Recordings untuk mengubah MKV menjadi MP4.
+7. Rekam demonstrasi notebook dan website dalam satu alur, lalu edit bagian jeda yang tidak diperlukan.
+
+C. CATATAN PRESENTASI
+- Jangan menyebut indeks produksi sebagai biomassa/populasi aktual.
+- Jangan menyebut parameter skenario sebagai hasil pengukuran atau hasil fitting.
+- Jangan mengklaim prediksi stok atau validasi model.
+- Sebutkan sumber KKP dan literatur pada slide atau caption.

@@ -1,0 +1,23 @@
+Ahmed, Q., Yousuf, F., Sarfraz, M., Ali, Q. M., Balkhour, M., Safi, S. Z., & Ashraf, M. A. (2015). Euthynnus affinis (little tuna): Fishery, bionomics, seasonal elemental variations, health risk assessment and conservational management. Frontiers in Life Science, 8(1), 71–96. https://doi.org/10.1080/21553769.2014.961617
+
+Burhanuddin, Martosewojo, S., & Hutomo, M. (1975). A preliminary study on the growth and food of Stolephorus spp. from the Jakarta Bay. Marine Research in Indonesia, 14, 1–30. https://doi.org/10.14203/mri.v14i0.340
+
+Chodrijah, U., Hidayat, T., & Noegroho, T. (2013). Estimasi parameter populasi ikan tongkol komo (Euthynnus affinis) di perairan Laut Jawa. BAWAL: Widya Riset Perikanan Tangkap, 5(3), 167–174. https://doi.org/10.15578/bawal.5.3.2013.167-174
+
+Mardlijah, S., Pane, A. R. P., Fauzi, M., Yusuf, H. N., Widiyastuti, H., Herlisman, Herlisman, Zamroni, A., Noegroho, T., Hufiadi, & Wagiyo, K. (2022). The fishing grounds and the exploitation status of kawakawa (Euthynnus affinis) in Java Sea, Indonesia. HAYATI Journal of Biosciences, 29(2), 255–265. https://doi.org/10.4308/hjb.29.2.255-265
+
+Mulya, M. B., Jhon, A. H., & Harahap, Z. A. (2021). Population dynamics of anchovy pekto (Stolephorus waitei) in the waters of Malacca Strait, North Sumatra, Indonesia. Biodiversitas, 22(7), 2693–2698. https://doi.org/10.13057/biodiv/d220718
+
+Pulungan, A., Kamal, M. M., & Zairion. (2022). Parameter populasi dan rasio potensi pemijahan ikan tongkol komo (Euthynnus affinis, Cantor 1849) di Laut Jawa sebelah utara Jawa Timur. Jurnal Penelitian Perikanan Indonesia, 28(3), 135–146. Halaman artikel KKP.
+
+Sulistyowati, B. I., Wijayanto, D., Hartoko, A., & Purnomo, P. W. (2026). Population dynamics of Encrasicholina devisi and Stolephorus insularis (Teleostei: Engraulidae) in Tegal Waters, Indonesia. Biodiversitas, 27(3). https://doi.org/10.13057/biodiv/d270319
+
+Beay, L. K., Suryanto, A., Darti, I., & Trisilowati. (2020). Hopf bifurcation and stability analysis of the Rosenzweig-MacArthur predator-prey model with stage-structure in prey. Mathematical Biosciences and Engineering, 17(4), 4080–4097. https://doi.org/10.3934/mbe.2020226
+
+Dawes, J. H. P., & Souza, M. O. (2013). A derivation of Holling's type I, II and III functional responses in predator-prey systems. Journal of Theoretical Biology, 327, 11–22. https://doi.org/10.1016/j.jtbi.2013.02.017
+
+Rosenzweig, M. L., & MacArthur, R. H. (1963). Graphical representation and stability conditions of predator-prey interactions. The American Naturalist, 97(895), 209–223. https://doi.org/10.1086/282272
+
+Stollenwerk, N., Aguiar, M., & Kooi, B. W. (2022). Modelling Holling type II functional response in deterministic and stochastic food chain models with mass conservation. Ecological Complexity. https://doi.org/10.1016/j.ecocom.2022.100982
+
+Volterra, V. (1926). Fluctuations in the abundance of a species considered mathematically. Nature, 118, 558–560. https://doi.org/10.1038/118558a0
